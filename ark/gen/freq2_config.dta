@@ -65,7 +65,7 @@
    "./default_particle_arms_config.txt"
    "./default_game_config.txt"
    "./songs/pod_demo/pod_demo.txt"
-   "./songs/ievenpolkka/ievenpolkka.txt"
+   "./songs/ievanpolkka/ievanpolkka.txt"
 }
 [1 0]
 (
@@ -6547,9 +6547,9 @@
          )
          (
             [51 5]
-            'IEVENPOLKKA'
-            ([1 66] 'midi_file' 'ievenpolkka_g.mid')
-            ([2 66] 'remix_midi_file' 'ievenpolkka_r.mid')
+            'IEVANPOLKKA'
+            ([1 66] 'midi_file' 'ievanpolkka_g.mid')
+            ([2 66] 'remix_midi_file' 'ievanpolkka_r.mid')
             ([3 66] 'tunnel_scale' 0.6)
             ([5 66] 'bpm' 119)
             ([6 66] 'song_bars' 60)
@@ -6844,7 +6844,8 @@
                )
             )
             ([370 5] 'arena_path' 'ConstructoP4')
-            ([371 5] 'duel' 1)
+            ([ 5] 'not_remix' 1)
+            ([371 5] 'duel' 0)
             (
                [372 5]
                'score_goal'
