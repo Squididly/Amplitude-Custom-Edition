@@ -8,10 +8,9 @@ They are Uncompressed PCM with 48000 hz frequency and 200 interleave
 ## Songs Added
 Otomania ft. Hatsune Miku - Ievan Polkka
 
-## Known Issues
-Singleplayer remix mode will crash.
+## Known Issues 
+Singleplayer remix mode will crash when backing out of the "Select Remix Editing Mode" screen.
 
-Exiting a song will go back to the Title Screen
 
 
 
