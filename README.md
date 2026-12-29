@@ -6,7 +6,7 @@ For the .str files I used mfaudio to create them
 They are Uncompressed PCM with 48000 hz frequency and 200 interleave
 
 ## Songs Added
-Otomania ft. Hatsune Miku - Ieven Polkka
+Otomania ft. Hatsune Miku - Ievan Polkka
 
 ## Known Issues
 Singleplayer remix mode will crash.
