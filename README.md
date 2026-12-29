@@ -11,8 +11,6 @@ Otomania ft. Hatsune Miku - Ieven Polkka
 ## Known Issues
 Singleplayer remix mode will crash.
 
-Load times are longer
-
 Exiting a song will go back to the Title Screen
 
 
